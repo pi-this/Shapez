@@ -1,0 +1,11 @@
+README.md
+pyproject.toml
+setup.py
+shapez/__init__.py
+shapez/shape.py
+shapez/tower.py
+shapez.egg-info/PKG-INFO
+shapez.egg-info/SOURCES.txt
+shapez.egg-info/dependency_links.txt
+shapez.egg-info/top_level.txt
+tests/test_square.py
